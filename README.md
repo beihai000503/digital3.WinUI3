@@ -25,7 +25,7 @@
 
 直接双击 `index.html` 即可在浏览器中打开预览。
 
-线上访问：**https://beihai10078.github.io/digital3.WinUI3/**
+线上访问：**https://beihai000503.github.io/digital3.WinUI3/**
 
 ## 📝 如何自定义
 
@@ -42,18 +42,18 @@
 
 1. 将本目录上传到任意 GitHub 仓库
 2. 仓库设置 → Pages → 选择 `main` 分支 / `root` 目录
-3. 稍等片刻后访问 `https://beihai10078.github.io/digital3.WinUI3/`
+3. 稍等片刻后访问 `https://beihai000503.github.io/digital3.WinUI3/`
 
 ## 🗂️ 相关项目
 
 | 项目 | 仓库 |
 |---|---|
-| ✈️ **Pixel Pilot (WinUI 3)** | https://github.com/Beihai10078/Pixel-Pilot-WinUI3 |
+| ✈️ **Pixel Pilot (WinUI 3)** | https://github.com/beihai000503/Pixel-Pilot-WinUI3 |
 | 📅 **智能节假日日历** | 同仓库根目录 `calendar.html` |
 
 ## 🎨 设计风格
 
-本项目采用与 [Pixel Pilot](https://github.com/Beihai10078/Pixel-Pilot-WinUI3) 游戏一致的 WinUI 3 / Fluent Design 设计语言：
+本项目采用与 [Pixel Pilot](https://github.com/beihai000503/Pixel-Pilot-WinUI3) 游戏一致的 WinUI 3 / Fluent Design 设计语言：
 
 - **Mica 材质背景**：半透明、柔和的磨砂玻璃质感
 - **Fluent 主色调**：`#0078D4` Windows 蓝
